@@ -25,43 +25,53 @@ Choose just created interpreter.
 
 ### **Debug**
 
-Set debug port to 9001
+Set debug port to 9001.
 
 ![debug-port-setup](https://user-images.githubusercontent.com/17720529/86540072-bf670780-bf0a-11ea-81e5-ea3ed2c6e626.png)
 
 ### **Server**
 
-Create new server
+Create new server.
 
 ![server-setup](https://user-images.githubusercontent.com/17720529/86540083-e9202e80-bf0a-11ea-9722-a1da6fb06a34.png)
 
 ### **Test Frameworks**
 
-Add remote interpreter
+Add remote interpreter.
 
 ![phpunit-remote](https://user-images.githubusercontent.com/17720529/86540122-2f758d80-bf0b-11ea-80a0-72f0f69932b3.png)
 
-Choose interpreter
+Choose interpreter.
 
 ![phpunit-add-interpreter](https://user-images.githubusercontent.com/17720529/86540128-5207a680-bf0b-11ea-8888-28e08fcbd455.png)
 
-Setup phpunit
+Setup phpunit.
 
 ![phpunit-interpreter-setup](https://user-images.githubusercontent.com/17720529/86540138-6ea3de80-bf0b-11ea-90eb-e6876af0795d.png)
 
 
-Press Apply and OK to close settings
+Press Apply and OK to close settings.
 
 
 ### **Run -> Edit Configurations...**
 
-Add new phpunit configuration
+Add new phpunit configuration.
 
 ![phpunit-add-tests](https://user-images.githubusercontent.com/17720529/86540175-d5c19300-bf0b-11ea-9ccc-670840f9d7aa.png)
 
-Setup configuration fore tests
+Setup configuration for tests.
 
 ![phpunit-tests-setup](https://user-images.githubusercontent.com/17720529/86540186-f12c9e00-bf0b-11ea-9dfa-562f20e79331.png)
 
 
+Test if everything work add break point in IndexController.
 
+![index-controller-break-point](https://user-images.githubusercontent.com/17720529/86540355-41583000-bf0d-11ea-874c-182c8c9014bd.png)
+
+And run tests configuration.
+
+![tests-configuration](https://user-images.githubusercontent.com/17720529/86540373-60ef5880-bf0d-11ea-87b6-884ff4889c2a.png)
+
+If everything good xdebug will stop on break point.
+
+Also in your browser type **http://localhost:8000/index** and press enter. That should work too.
