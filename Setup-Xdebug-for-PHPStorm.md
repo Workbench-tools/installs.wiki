@@ -11,4 +11,3 @@ Add interpreter press +
 
 Choose From Docker, Vagrant, VM...
 
-![interpreter-setup-1](https://drive.google.com/file/d/1N_t9vbt_KZ8VWIKosQeBzTnilhYvpi99/view?usp=sharing)
