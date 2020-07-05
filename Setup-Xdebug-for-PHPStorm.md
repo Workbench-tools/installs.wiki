@@ -1,9 +1,9 @@
 After installation symfony application with docker ([installation source](https://github.com/Workbench-tools/installs/tree/master/docker-symfony)) need some configuration for PHPStorm to work with Xdebug.
 
 
-**File -> Settings -> Languages & Frameworks**
+### **File -> Settings -> Languages & Frameworks**
 
-**PHP**
+### **PHP**
 
 CLI Interpreter ...
 
@@ -23,19 +23,19 @@ Choose just created interpreter.
 
 ![choosing-interpreter](https://user-images.githubusercontent.com/17720529/86540062-acecce00-bf0a-11ea-8673-0c1cff9a5774.png)
 
-**Debug**
+### **Debug**
 
 Set debug port to 9001
 
 ![debug-port-setup](https://user-images.githubusercontent.com/17720529/86540072-bf670780-bf0a-11ea-81e5-ea3ed2c6e626.png)
 
-**Server**
+### **Server**
 
 Create new server
 
 ![server-setup](https://user-images.githubusercontent.com/17720529/86540083-e9202e80-bf0a-11ea-9722-a1da6fb06a34.png)
 
-**Test Frameworks**
+### **Test Frameworks**
 
 Add remote interpreter
 
@@ -53,7 +53,7 @@ Setup phpunit
 Press Apply and OK to close settings
 
 
-**Run -> Edit Configurations...**
+### **Run -> Edit Configurations...**
 
 Add new phpunit configuration
 
