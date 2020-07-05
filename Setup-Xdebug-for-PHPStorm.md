@@ -11,13 +11,15 @@ Add interpreter press +
 
 Choose From Docker, Vagrant, VM...
 
+Setup your remote interpreter and press OK.
+
 ![interpreter-setup-1](https://user-images.githubusercontent.com/17720529/86539966-a447c800-bf09-11ea-8860-a7efe48605d7.png)
 
-After setting up your remote interpreter press ok.
+Setup your CLI Interpreter press OK.
 
 ![interpreter-setup-2](https://user-images.githubusercontent.com/17720529/86540027-38199400-bf0a-11ea-97f5-9f6245776c4a.png)
 
-After setting up your CLI Interpreter press ok and choose that interpreter.
+Choose just created interpreter.
 
 ![choosing-interpreter](https://user-images.githubusercontent.com/17720529/86540062-acecce00-bf0a-11ea-8673-0c1cff9a5774.png)
 
