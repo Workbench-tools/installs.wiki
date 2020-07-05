@@ -66,7 +66,11 @@ Setup configuration for tests.
 
 ### **Testing Xdebug**
 
-Test if everything work add break point in IndexController.
+To test if everything work start your application running command `bin/inti.sh`
+
+![init](https://user-images.githubusercontent.com/17720529/86540690-eaa02580-bf0f-11ea-981a-0a8dd444daf8.png)
+
+Add break point in IndexController.
 
 ![index-controller-break-point](https://user-images.githubusercontent.com/17720529/86540355-41583000-bf0d-11ea-874c-182c8c9014bd.png)
 
