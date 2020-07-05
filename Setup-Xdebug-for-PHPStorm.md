@@ -64,6 +64,8 @@ Setup configuration for tests.
 ![phpunit-tests-setup](https://user-images.githubusercontent.com/17720529/86540186-f12c9e00-bf0b-11ea-9dfa-562f20e79331.png)
 
 
+### **Testing Xdebug**
+
 Test if everything work add break point in IndexController.
 
 ![index-controller-break-point](https://user-images.githubusercontent.com/17720529/86540355-41583000-bf0d-11ea-874c-182c8c9014bd.png)
@@ -75,3 +77,16 @@ And run tests configuration.
 If everything good xdebug will stop on break point.
 
 Also in your browser type **http://localhost:8000/index** and press enter. That should work too.
+
+
+Next add break point within your IndexCommand execute method.
+
+![index-command](https://user-images.githubusercontent.com/17720529/86540541-d7408a80-bf0e-11ea-9960-f99c06c0b80c.png)
+
+Connect to container run command in terminal `docker-compose exec php_debug_app bash`
+
+![connect-to-container](https://user-images.githubusercontent.com/17720529/86540590-4322f300-bf0f-11ea-91ab-f3aa4562b1ff.png)
+
+And within container run command `bin/console IndexCommand`
+
+![run-command](https://user-images.githubusercontent.com/17720529/86540567-1242be00-bf0f-11ea-9175-47e735e1e7b9.png)
